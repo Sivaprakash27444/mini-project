@@ -5,6 +5,6 @@ def add_student(name,marks):
 def display_students():
     for name,marks in student.items():
         print(name,":",marks)
-add_student("Selva",85)
-add_student("Anaita",90)
+add_student("Siva",85)
+add_student("Prakash",90)
 display_students()
